@@ -10,6 +10,7 @@
 - 💻 Focused on **Full Stack Development** — Java, JavaScript, React.js, Node.js, HTML, CSS, SQL
 - 🚀 Building projects like **NutriAI** (AI-powered nutrition & fitness coach) and a MERN-stack Todo app
 - 🌱 Currently strengthening my backend skills and working on new full stack projects
+- 🧩 Practicing DSA & problem solving on [LeetCode](https://leetcode.com/u/jeremiah7879/)
 - 📫 Reach me on [LinkedIn](https://linkedin.com/in/your-linkedin-handle)
 
 ### 🛠️ Tech Stack
@@ -27,6 +28,10 @@
 
 <p align="center">
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=Jeremiah777978&theme=tokyonight" />
+</p>
+
+<p align="center">
+<img src="https://leetcard.jacoblin.cool/jeremiah7879?theme=dark&font=Fira+Code" />
 </p>
 
 ### 🚀 Featured Projects
